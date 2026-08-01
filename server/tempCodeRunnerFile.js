@@ -1,0 +1,1 @@
+app.use('/api/bookings',require('./routes/booking.js'));
