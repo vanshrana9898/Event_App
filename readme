@@ -1,0 +1,61 @@
+# 🎟️ Eventora – Event Booking & Management Platform
+
+**Eventora** is a full-stack MERN (MongoDB, Express.js, React, Node.js) web application designed for seamlessly discovering local events, managing ticket booking requests with secure OTP verification, and tracking user bookings via a personalized dashboard.
+
+---
+
+## 📸 Screenshots
+
+*(You can add your screenshot links here after pushing to GitHub)*
+
+| Event Discovery | Booking & OTP Verification | User Dashboard |
+|---|---|---|
+| ![Landing Page](screenshots/landing.png) | ![Booking Details](screenshots/booking.png) | ![Dashboard](screenshots/dashboard.png) |
+
+---
+
+## 🌟 Key Features
+
+* **🔐 User Authentication:** Secure Sign-Up and Login workflows powered by **JWT (JSON Web Tokens)**.
+* **🔍 Event Discovery & Search:** Dynamic event browsing with real-time title search and category filtering (Tech, Business, etc.).
+* **📲 Email OTP Verification:** Integrated 6-digit OTP confirmation system before placing ticket requests.
+* **📊 Seat Availability Tracking:** Real-time capacity updates showing total seats and remaining availability.
+* **📋 User Dashboard:** Dedicated panel to manage personal booking requests with live status tracking (`Pending`, `Confirmed`, `Cancelled`).
+
+---
+
+## 🛠️ Tech Stack
+
+### **Frontend**
+* **React.js** (Vite build system)
+* **Tailwind CSS** (Responsive UI & Styling)
+* **React Router DOM** (Client-side routing)
+
+### **Backend**
+* **Node.js** & **Express.js** (REST API)
+* **MongoDB** & **Mongoose** (Database & ODM)
+* **Nodemailer** (Email service for OTP delivery)
+* **JWT** (Protected routes & session handling)
+
+---
+
+## 📁 Project Structure
+
+```text
+Eventora/
+├── backend/
+│   ├── config/          # DB connection & Cloudinary setup
+│   ├── controllers/     # Auth and Event business logic
+│   ├── middleware/      # JWT & Admin route guards
+│   ├── model/           # Mongoose schemas (User, Event, Booking)
+│   ├── routes/          # API endpoint routes
+│   ├── utils/           # Nodemailer & OTP helper utilities
+│   ├── .env             # Environment variables (Ignored)
+│   └── index.js         # Backend entry point
+│
+└── frontend/            # React frontend directory
+    ├── src/
+    │   ├── components/  # Navbar, Event Cards, Modals
+    │   ├── pages/       # Home, Login, Signup, Dashboard, EventDetails
+    │   └── App.jsx      # Route definitions
+    └── package.json
